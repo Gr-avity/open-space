@@ -40,6 +40,12 @@ jobs:
         mapfile -d '' -t changed_files < <(jq -j '.[] | . + "\u0000"' <<< "${CHANGED_FILES:-[]}")
         mapfile -d '' -t removed_files < <(jq -j '.[] | . + "\u0000"' <<< "${REMOVED_FILES:-[]}")
 
+        escape_line() {
+          local value=${1//$'\r'/\\r}
+          value=${value//$'\n'/\\n}
+          printf '%s' "$value"
+        }
+
         count=$(( ${#changed_files[@]} + ${#removed_files[@]} ))
 
         {
@@ -48,7 +54,12 @@ jobs:
 
           printf '<details>\n<summary>Added, modified or renamed: %d</summary>\n\n```\n' "${#changed_files[@]}"
           if (( ${#changed_files[@]} > 0 )); then
-            file -- "${changed_files[@]}"
+            mapfile -d '' -t file_infos < <(file -0 -- "${changed_files[@]}")
+            for info in "${file_infos[@]}"; do
+              info=${info//$'\r'/ }
+              info=${info//$'\n'/ }
+              printf '%s\n' "$info"
+            done
           else
             printf 'None\n'
           fi
@@ -56,7 +67,9 @@ jobs:
 
           printf '### Removed: %d\n\n```\n' "${#removed_files[@]}"
           if (( ${#removed_files[@]} > 0 )); then
-            printf '%s\n' "${removed_files[@]}"
+            for path in "${removed_files[@]}"; do
+              printf -- '- %s\n' "$(escape_line "$path")"
+            done
           else
             printf 'None\n'
           fi
