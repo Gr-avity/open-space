@@ -11,7 +11,7 @@
 [![.NET SDK](https://img.shields.io/badge/.NET%20SDK-10-512bd4?style=for-the-badge&logo=dotnet&logoColor=white)](./global.json)
 [![Steam](https://img.shields.io/badge/Steam-SS14-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1255460/Space_Station_14/)
 
-[About](#about) · [Quick start](#quick-start) · [Contributing](#contributing) · [License](#license) · [Русский](./README.md)
+[About](#about) · [Quick start](#quick-start) · [Contributing](#contributing) · [Development resources](#development-resources) · [License](#license) · [Русский](./README.md)
 
 </div>
 
@@ -63,13 +63,20 @@ Found a bug or have an idea? [Open an issue](https://github.com/Russian-Colonial
 
 [Download the SS14 client](https://spacestation14.com/about/download/) · [SS14 documentation](https://docs.spacestation14.io/)
 
+## Development resources
+
+| Resource | Description |
+| --- | --- |
+| [GitHub](https://github.com/Russian-Colonial-Marines/open-space) | Source code, issues and pull requests. |
+| [Contribution guide](./CONTRIBUTING.md) | Guidelines for contributors. |
+
 ## License
 
 All code in this codebase is released under the [AGPL-3.0](LICENSE-AGPLv3.TXT)-or-later license. Each file includes REUSE Specification headers or separate .license files that specify a dual license option. This dual licensing is provided to simplify the process for projects that are not using AGPL, allowing them to adopt the relevant portions of the code under an alternative license.
 
 Most media assets are licensed under [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) unless stated otherwise. Assets have their license and the copyright in the metadata file. [Example](https://github.com/space-wizards/space-station-14/blob/master/Resources/Textures/Objects/Tools/crowbar.rsi/meta.json).
 
-The inherited [Contributor License Agreement (CLA)](LICENSE-CLA.TXT) names Arcane SS14 Organization as the party to the agreement, not Open-Space.
+The [Contributor License Agreement (CLA)](LICENSE-CLA.TXT) names Open-Space as the party to the agreement. For licensing inquiries, contact [als@stopco.ru](mailto:als@stopco.ru).
 
 > [!NOTE]
 > Some assets are licensed under the non-commercial [CC-BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) or similar non-commercial licenses and will need to be removed if you wish to use this project commercially.

@@ -11,7 +11,7 @@
 [![.NET SDK](https://img.shields.io/badge/.NET%20SDK-10-512bd4?style=for-the-badge&logo=dotnet&logoColor=white)](./global.json)
 [![Steam](https://img.shields.io/badge/Steam-SS14-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1255460/Space_Station_14/)
 
-[О проекте](#о-проекте) · [Быстрый старт](#быстрый-старт) · [Участие](#участие) · [Лицензия](#лицензия) · [English](./README-EN.md)
+[О проекте](#о-проекте) · [Быстрый старт](#быстрый-старт) · [Участие](#участие) · [Ресурсы для разработчиков](#ресурсы-для-разработчиков) · [Лицензия](#лицензия) · [English](./README-EN.md)
 
 </div>
 
@@ -63,13 +63,20 @@ dotnet run --project Content.Trauma.Client/Content.Trauma.Client.csproj -c Tools
 
 [Скачать клиент SS14](https://spacestation14.com/about/download/) · [Документация SS14](https://docs.spacestation14.io/)
 
+## Ресурсы для разработчиков
+
+| Ресурс | Описание |
+| --- | --- |
+| [GitHub](https://github.com/Russian-Colonial-Marines/open-space) | Исходный код, задачи и PR. |
+| [Правила участия](./CONTRIBUTING.md) | Руководство для контрибьюторов. |
+
 ## Лицензия
 
 Весь код проекта распространяется по лицензии [AGPL-3.0](LICENSE-AGPLv3.TXT) или любой более поздней версии. Для каждого файла вариант двойного лицензирования указан в заголовке по спецификации REUSE или в отдельном файле `.license`. Двойное лицензирование упрощает использование отдельных частей кода в проектах, которые не используют AGPL: они могут взять эти части на условиях альтернативной лицензии.
 
 Большинство медиафайлов распространяется по лицензии [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), если не указано иное. Лицензия и сведения об авторских правах указаны в файле метаданных ресурса. [Пример](https://github.com/space-wizards/space-station-14/blob/master/Resources/Textures/Objects/Tools/crowbar.rsi/meta.json).
 
-В унаследованном [лицензионном соглашении с участниками (CLA)](LICENSE-CLA.TXT) стороной соглашения указана Arcane SS14 Organization, а не Open-Space.
+В [лицензионном соглашении с участниками (CLA)](LICENSE-CLA.TXT) стороной соглашения указан Open-Space. Вопросы по лицензированию: [als@stopco.ru](mailto:als@stopco.ru).
 
 > [!NOTE]
 > Некоторые ресурсы распространяются по некоммерческой лицензии [CC-BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) или аналогичным некоммерческим лицензиям. Если вы хотите использовать проект в коммерческих целях, эти ресурсы нужно удалить.
