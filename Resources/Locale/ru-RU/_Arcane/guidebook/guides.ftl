@@ -11,7 +11,8 @@ guide-entry-sop-security = Служба безопасности
 guide-entry-sop-service = Сервисный отдел
 guide-entry-sop-service-librarian = библиотекарь
 
-guide-entry-arcane-server-rules-rule-x = 7. Взаимодействие с модерацией # Open-Space-Edit: 8. > 7.
+# Open-Space-Edit: 8. > 7.
+guide-entry-arcane-server-rules-rule-x = 7. Взаимодействие с модерацией
 guide-entry-space-law-laws-space-rights = Права разумных существ (ПРС)
 guide-entry-acts = Правовое
 guide-entry-arcane-server-rules = Правила сервера
