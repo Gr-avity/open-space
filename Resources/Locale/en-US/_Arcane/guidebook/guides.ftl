@@ -1,5 +1,5 @@
 guide-entry-arcane = Arcane
-guide-entry-arcane-server-rules-rule-x = X. Secret Rule
+guide-entry-arcane-server-rules-rule-x = 7. Interaction with moderation
 guide-entry-space-law-laws-space-rights = Space rights
 
 guide-entry-acts = Legal
