@@ -17,15 +17,17 @@ jobs:
     - name: Checkout
       uses: actions/checkout@v4.2.2
       with:
+        # Non-cone mode so every .ogg matches, not only Resources/Audio.
         sparse-checkout: |
-          Resources/Audio
+          **/*.ogg
+        sparse-checkout-cone-mode: false
         persist-credentials: false
 
     - name: Get changed files
       id: files
       uses: Ana06/get-changed-files@v2.3.0
       with:
-        format: 'space-delimited'
+        format: 'json'
         filter: '**.ogg'
 
     - name: Write audio report
@@ -35,15 +37,8 @@ jobs:
       run: |
         set -euo pipefail
 
-        changed_files=()
-        if [[ -n "${CHANGED_FILES}" ]]; then
-          read -r -a changed_files <<< "${CHANGED_FILES}"
-        fi
-
-        removed_files=()
-        if [[ -n "${REMOVED_FILES}" ]]; then
-          read -r -a removed_files <<< "${REMOVED_FILES}"
-        fi
+        mapfile -d '' -t changed_files < <(jq -j '.[] | . + "\u0000"' <<< "${CHANGED_FILES:-[]}")
+        mapfile -d '' -t removed_files < <(jq -j '.[] | . + "\u0000"' <<< "${REMOVED_FILES:-[]}")
 
         count=$(( ${#changed_files[@]} + ${#removed_files[@]} ))
 
