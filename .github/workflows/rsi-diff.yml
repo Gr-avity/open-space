@@ -13,6 +13,12 @@ concurrency:
 jobs:
   diff:
     name: Diff
+    # Open-Space-Start
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    # Open-Space-End
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
