@@ -54,11 +54,11 @@ jobs:
 
           printf '<details>\n<summary>Added, modified or renamed: %d</summary>\n\n```\n' "${#changed_files[@]}"
           if (( ${#changed_files[@]} > 0 )); then
-            mapfile -d '' -t file_infos < <(file -0 -- "${changed_files[@]}")
-            for info in "${file_infos[@]}"; do
+            for path in "${changed_files[@]}"; do
+              info=$(file -b -- "$path")
               info=${info//$'\r'/ }
               info=${info//$'\n'/ }
-              printf '%s\n' "$info"
+              printf '%s: %s\n' "$(escape_line "$path")" "$info"
             done
           else
             printf 'None\n'
